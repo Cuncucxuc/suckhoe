@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "84929257610",
+    "project_id": "suckhoe-c770d",
+    "storage_bucket": "suckhoe-c770d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:84929257610:android:2f7a1ef5555bf6eac54d73",
+        "android_client_info": {
+          "package_name": "com.example.suckhoe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDLPcg1FjOUjSDjJitQfBCgUhiWyXVFZWk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
