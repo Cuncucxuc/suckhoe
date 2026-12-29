@@ -4,7 +4,10 @@ import 'package:google_generative_ai/google_generative_ai.dart';
 import '../../models/meal_analysis_model.dart';
 
 class GeminiService {
-  static const String apiKey = 'AQ.Ab8RN6IbUv3688d1k8upyd49BvC45PhHm5XFBtXhubF3yeYiqw';
+  static const String apiKey = String.fromEnvironment(
+    'GEMINI_API_KEY',
+    defaultValue: 'YOUR_GEMINI_API_KEY',
+  );
   GenerativeModel? _model;
   ChatSession? _chat;
 
